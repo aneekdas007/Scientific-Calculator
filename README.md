@@ -51,7 +51,7 @@ A browser-based scientific calculator built using **HTML, CSS, and Vanilla JavaS
 1. Clone the repository:
 
    ```bash
-   git clone <https://github.com/aneekdas007/Scientific-Calculator/>
+   git clone https://github.com/aneekdas007/Scientific-Calculator.git
    ```
 
 2. Open the project folder.
